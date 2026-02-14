@@ -180,10 +180,20 @@ class Context {
 
   async transcribeAudio() {
     const buffer = await fetchAudio(this.event.messageId);
+    if (!buffer || buffer.length === 0) {
+      throw new Error(t('__ERROR_AUDIO_TRANSCRIPTION'));
+    }
     const file = `/tmp/${this.event.messageId}.m4a`;
-    fs.writeFileSync(file, buffer);
-    const { text } = await generateTranscription({ file, buffer });
-    this.transcription = convertText(text);
+    try {
+      fs.writeFileSync(file, buffer);
+      const { text } = await generateTranscription({ file, buffer });
+      if (!text || !text.trim()) {
+        throw new Error(t('__ERROR_AUDIO_TRANSCRIPTION'));
+      }
+      this.transcription = convertText(text);
+    } finally {
+      if (fs.existsSync(file)) fs.unlinkSync(file);
+    }
   }
 
   async transcribeImage() {

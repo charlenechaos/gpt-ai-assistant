@@ -103,6 +103,7 @@ const ja = {
   __COMPLETION_QUOTATION_MARK_OPENING: '「',
   __COMPLETION_QUOTATION_MARK_CLOSING: '」',
   __COMPLETION_VISION: 'この画像には何がありますか？',
+  __ERROR_AUDIO_TRANSCRIPTION: '音声メッセージを認識できませんでした。マイクの権限が有効になっていることを確認して、もう一度録音してください。',
   __ERROR_ECONNABORTED: '接続がタイムアウトしました。',
   __ERROR_UNKNOWN: '技術的な問題が発生しています。',
   __ERROR_MAX_GROUPS_REACHED: '最大ユーザー数に達しています。',

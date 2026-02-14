@@ -103,6 +103,7 @@ const zh = {
   __COMPLETION_QUOTATION_MARK_OPENING: '「',
   __COMPLETION_QUOTATION_MARK_CLOSING: '」',
   __COMPLETION_VISION: '這張圖片裡有什麼？',
+  __ERROR_AUDIO_TRANSCRIPTION: '無法辨識語音訊息，請確認麥克風權限已開啟並重新錄製。',
   __ERROR_ECONNABORTED: '這個問題太複雜了',
   __ERROR_UNKNOWN: '系統出了點狀況',
   __ERROR_MAX_GROUPS_REACHED: '群組數量到達上限了',

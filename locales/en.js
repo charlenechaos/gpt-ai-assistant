@@ -103,6 +103,7 @@ const en = {
   __COMPLETION_QUOTATION_MARK_OPENING: '"',
   __COMPLETION_QUOTATION_MARK_CLOSING: '"',
   __COMPLETION_VISION: 'What\'s in this image?',
+  __ERROR_AUDIO_TRANSCRIPTION: 'Unable to recognize the voice message. Please make sure microphone permission is enabled and try recording again.',
   __ERROR_ECONNABORTED: 'Timed out',
   __ERROR_UNKNOWN: 'Something went wrong',
   __ERROR_MAX_GROUPS_REACHED: 'Maximum groups reached',
